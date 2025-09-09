@@ -1,0 +1,29 @@
+plugins {
+  id 'com.android.library'
+  id 'org.jetbrains.kotlin.android'
+}
+
+android {
+  namespace 'com.signaturelite'
+  compileSdk 35
+
+  defaultConfig {
+    minSdk 23
+    targetSdk 35
+    consumerProguardFiles 'consumer-rules.pro'
+  }
+
+  buildFeatures {
+    buildConfig false
+  }
+
+  packagingOptions {
+    jniLibs {
+      useLegacyPackaging false
+    }
+  }
+}
+
+dependencies {
+  implementation 'com.facebook.react:react-android:0.79.0'
+}
